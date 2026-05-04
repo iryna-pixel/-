@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Art de Marche — Магазин взуття</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="logo">L'Art de Marche</div>
+            <nav>
+                <ul>
+                    <li><a href="#">Новинки</a></li>
+                    <li><a href="#">Каталог</a></li>
+                    <li><a href="#">Про нас</a></li>
+                    <li><a href="#">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+                <div class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span>1</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-wrapper">
+            <div class="hero container">
+                <div class="hero-text">
+                    <span class="badge">Нова колекція 2026</span>
+                    <h1>Крок у світ <span class="accent">елегантності</span></h1>
+                    <p>Відкрийте для себе унікальну колекцію взуття, створеного для витонченого смаку. Кожна пара — це поєднання комфорту і стилю.</p>
+                    <div class="hero-btns">
+                        <a href="#" class="btn btn-black">Обрати свою пару &rarr;</a>
+                        <a href="#" class="btn btn-outline">Дізнатись більше</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://i1-c.pinimg.com/1200x/0a/b2/22/0ab222aa386fcfc1addeb4e413f09b33.jpg" alt="Головне фото">
+                </div>
+            </div>
+        </section>
+
+        <section class="benefits container">
+            <div class="benefit-item">
+                <div class="icon-box"><i class="fa-solid fa-truck-fast"></i></div>
+                <h3>Безкоштовна доставка</h3>
+                <p>На замовлення від 2000 грн по всій Україні</p>
+            </div>
+            <div class="benefit-item">
+                <div class="icon-box"><i class="fa-solid fa-award"></i></div>
+                <h3>Гарантія якості</h3>
+                <p>Тільки натуральні матеріали та перевірені виробники</p>
+            </div>
+            <div class="benefit-item">
+                <div class="icon-box"><i class="fa-solid fa-rotate-left"></i></div>
+                <h3>Легке повернення</h3>
+                <p>Обмін та повернення протягом 14 днів</p>
+            </div>
+            <div class="benefit-item">
+                <div class="icon-box"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                <h3>Ексклюзивні моделі</h3>
+                <p>Унікальні дизайни, яких немає в інших</p>
+            </div>
+        </section>
+
+        <section class="catalog container">
+            <div class="section-title">
+                <h2>Наша <span>колекція</span></h2>
+                <p>Кожна пара створена з любов'ю до деталей та досконалості</p>
+            </div>
+
+            <div class="filter-btns">
+                <button class="filter-btn active">Всі</button>
+                <button class="filter-btn">Туфлі на підборах</button>
+                <button class="filter-btn">Балетки</button>
+                <button class="filter-btn">Сандалі</button>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://i1-c.pinimg.com/736x/2e/a7/b1/2ea7b1219cc1945e573c7b17360c727e.jpg" alt="Product">
+                        <input type="checkbox" id="fav1" class="heart-checkbox">
+                        <label for="fav1" class="heart-label"><i class="fa-solid fa-heart"></i></label>
+                        <button class="quick-view">Швидкий перегляд</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">★★★★★ <span>(5.0)</span></div>
+                        <h4>Соліс</h4>
+                        <p class="price">6 499 грн</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://i1-c.pinimg.com/736x/ed/1d/82/ed1d82fd68f2fe653eb96c17d322ab62.jpg" alt="Product">
+                        <input type="checkbox" id="fav2" class="heart-checkbox">
+                        <label for="fav2" class="heart-label"><i class="fa-solid fa-heart"></i></label>
+                        <button class="quick-view">Швидкий перегляд</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">★★★★★ <span>(5.0)</span></div>
+                        <h4>Марія</h4>
+                        <p class="price">3 999 грн</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://i.pinimg.com/736x/c2/95/e9/c295e9a143b5c779931158830387f148.jpg" alt="Product">
+                        <input type="checkbox" id="fav3" class="heart-checkbox">
+                        <label for="fav3" class="heart-label"><i class="fa-solid fa-heart"></i></label>
+                        <button class="quick-view">Швидкий перегляд</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">★★★★☆ <span>(4.0)</span></div>
+                        <h4>Латтешка</h4>
+                        <p class="price">2 699 грн</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="new-tag">NEW</span>
+                        <img src="https://i1-c.pinimg.com/736x/81/da/d3/81dad358bb41b7e60a4bad978c68b295.jpg" alt="Product">
+                        <input type="checkbox" id="fav4" class="heart-checkbox">
+                        <label for="fav4" class="heart-label"><i class="fa-solid fa-heart"></i></label>
+                        <button class="quick-view">Швидкий перегляд</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">★★★★★ <span>(5.0)</span></div>
+                        <h4>Сталь</h4>
+                        <p class="price">4 199 грн</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="new-tag">NEW</span>
+                        <img src="https://i.pinimg.com/736x/55/d6/1d/55d61ddc07c26aea9e0ef0f8b1913fe9.jpg" alt="Product">
+                        <input type="checkbox" id="fav5" class="heart-checkbox">
+                        <label for="fav5" class="heart-label"><i class="fa-solid fa-heart"></i></label>
+                        <button class="quick-view">Швидкий перегляд</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">★★★★★ <span>(5.0)</span></div>
+                        <h4>Белла</h4>
+                        <p class="price">2 999 грн</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://i.pinimg.com/736x/58/59/84/5859845db761f0a0adc0be94a82fe126.jpg" alt="Product">
+                        <input type="checkbox" id="fav6" class="heart-checkbox">
+                        <label for="fav6" class="heart-label"><i class="fa-solid fa-heart"></i></label>
+                        <button class="quick-view">Швидкий перегляд</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">★★★★☆ <span>(4.0)</span></div>
+                        <h4>Пава</h4>
+                        <p class="price">5 500 грн</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>L'Art de Marche</h3>
+                <p>Дозволь собі сяяти</p>
+                <div class="socials">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-regular fa-envelope"></i>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Покупцям</h4>
+                <ul>
+                    <li><a href="#">Доставка та оплата</a></li>
+                    <li><a href="#">Обмін та повернення</a></li>
+                    <li><a href="#">Таблиця розмірів</a></li>
+                    <li><a href="#">Догляд за взуттям</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Про нас</h4>
+                <ul>
+                    <li><a href="#">Наша історія</a></li>
+                    <li><a href="#">Магазини</a></li>
+                    <li><a href="#">Контакти</a></li>
+                    <li><a href="#">Вакансії</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Розсилка</h4>
+                <div class="subscribe">
+                    <input type="email" placeholder="Email">
+                    <button><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
